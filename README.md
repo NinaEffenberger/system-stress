@@ -5,7 +5,7 @@ Assessing climate resilience in modern power systems is difficult: messy histori
 This repository demonstrates a practical, analytical pipeline at the climate–energy nexus. Using Central Europe (Germany, France, Switzerland, Austria) as a case study, it bridges weather and power system modeling to quantify how weather can strain highly-renewable grids.
 
 ## Key findings
-* Between 2016 and 2019, hourly residual load peaked at ~200 GW in January 2017, where combined wind and solar generation across the four countries collapsed to around only 1% of demand (2.3 GW vs. 202.5 GW load). The most severe 7-day stress window (also in January 2017) accumulated nearly 30 TWh of residual load. For comparison: this is roughly half of Switzerland's entire annual electricity consumption ([BFE / energeia plus, 2026](https://energeiaplus.com/2026/02/06/elektrizitaetsbilanz-der-schweiz-2025-stromverbrauch-gestiegen/?translateto=en)).
+* Between 2016 and 2019, hourly residual load peaked at ~200 GW in January 2017, where combined wind and solar generation across the four countries collapsed to around only 1% of demand (2.3 GW vs. 202.5 GW load). The most severe 7-day stress window (also in January 2017) accumulated nearly 30 TWh of residual load (the remaining electricity demand that cannot be met by wind and solar generation). For comparison: this is roughly half of Switzerland's entire annual electricity consumption ([BFE / energeia plus, 2026](https://energeiaplus.com/2026/02/06/elektrizitaetsbilanz-der-schweiz-2025-stromverbrauch-gestiegen/?translateto=en)).
 
 ![Extreme load event.](figures/01_load.png)
 
