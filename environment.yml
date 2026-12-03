@@ -1,0 +1,18 @@
+name: system-stress
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python>=3.12
+  - pandas>=3
+  - numpy>=1.26.4
+  - xarray>=2026.1
+  - netcdf4>=1.7.2,!=1.7.4
+  - geopandas>=1
+  - cartopy>=0.25.0
+  - plotly>=6.4.0
+  - matplotlib>=3.10.7
+  - pypsa>=1.1
+  - jupyterlab
+  - ipykernel
+  - python-kaleido
